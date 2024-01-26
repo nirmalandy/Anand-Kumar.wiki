@@ -1,3 +1,3 @@
-#Welcome to the Anand-Kumar wiki!
+## Welcome to the Anand-Kumar wiki!
 The career journey started in 2003 with campus placement in Syntel Ltd(Atos). I was trained in Mainframe technology to support the warehouse management of Daimler Chrysler. Within a year, I was assigned the role of module lead as I had to help all my 4 team members to get the work completed. After spending 2 years in Syntel, I joined John Deere in 2005. I was the one who had the responsibility to bring other team members of mainframes up to the speed in technology. I was put on first pilot product. The future growth of Technology center in India was dependent on the success of multiple such pilot programs. We proved the quality delivery of the product which led to big growth of Technology center. 
 After 3 years playing the role of developer in Order fulfilment domain, I took the responsibility of technical lead in Customer Master area of Master Data Management. 
